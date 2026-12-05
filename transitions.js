@@ -4,10 +4,10 @@
   const pageContent = document.querySelector('main') || body;
   pageContent.classList.add('page-enter');
 
-  const current = location.pathname.split('/').pop() || 'index.html';
+  const current = location.pathname.split('/').filter(Boolean).pop() || 'home';
   document.querySelectorAll('.navlinks a').forEach(link => {
     const href = link.getAttribute('href') || '';
-    if (href.split('#')[0] === current) link.classList.add('active');
+    if ((href.split('#')[0].split('/').filter(Boolean).pop() || 'home') === current) link.classList.add('active');
   });
 
   if (reduceMotion) return;

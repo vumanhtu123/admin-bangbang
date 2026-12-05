@@ -17,3 +17,16 @@ python3 -m http.server 8000
 ```
 
 Sau đó truy cập `http://localhost:8000`.
+
+## Render: URL gọn không có `.html`
+
+Trong Render Dashboard, mở Static Site → **Redirects/Rewrites** và tạo các rule sau với Action **Rewrite**:
+
+| Source | Destination |
+|---|---|
+| `/home` | `/index.html` |
+| `/news` | `/news.html` |
+| `/guide` | `/guide.html` |
+| `/ranking` | `/ranking.html` |
+
+Các đường dẫn điều hướng trong web đã dùng `/home`, `/news`, `/guide` và `/ranking`. Nếu chưa thêm các rewrite này trên Render, các đường dẫn gọn có thể trả về 404.
