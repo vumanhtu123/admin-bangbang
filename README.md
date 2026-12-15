@@ -4,7 +4,8 @@ Website giới thiệu BBTank Mobile.
 
 ## Nội dung hiện có
 
-- Trang chủ với liên kết tải Android và iOS (đường dẫn sẽ cập nhật sau)
+- Android: tải trực tiếp APK 0.1.2 tại `/downloads/BBtank-0.1.2.apk`
+- iOS: tham gia TestFlight tại https://testflight.apple.com/join/m7HTXTJW
 - Tin tức, hướng dẫn và bảng xếp hạng mẫu
 - Khu vực cộng đồng Facebook, Discord và Zalo
 
